@@ -1,0 +1,114 @@
+:root{
+    --grey: #212121;
+    --green: #009660;
+    --white: #e9e9e9;
+    --black: #0c0c0c;
+}
+@font-face {
+    font-family: Neu;
+    src: url(NeueMachina-Regular.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: var(--white);
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: sans-serif;
+}
+body{
+    background-color: var(--black);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    position: fixed;
+    width: 100%;
+}
+.nav1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav1 img{
+    height: 40px;
+}
+.nav2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.nav2 img{
+    height: 25px;
+    border-radius: 50%;
+}
+.nav2 h4{
+    font-family: Neu;
+    font-weight: 100;
+}
+.nav3{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.nav3 img{
+    height: 20px;
+    border-radius: 50%;
+}
+
+@media (max-width: 550px) {
+    nav{
+        padding: 10px 10px;
+    }
+    .nav1 img{
+        height: 25px;
+    }
+    .nav2{
+        display: none;
+    }
+    .nav3{
+        display: flex;
+
+    }
+}
+
+main{
+    padding: 100px 60px;
+}
+.section1{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    /* padding: 15px 60px; */
+    font-family: Neu;
+}
+.section1 .left{
+    width: 42%;
+} 
+.section1 .left h1{
+    font-size: 48px;
+}
+.section1 .left .tags{
+    display: flex;
+    align-self: center;
+    gap: 5px;
+    margin: 30px 0px;
+    flex-wrap: wrap;
+}
+.section1 .left .tags h4{
+    background-color: var(--grey);
+    padding: 10px 20px;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+.section1 .right{
+    background-color: blue;
+    width: 45%;
+}
